@@ -1,0 +1,48 @@
+{"text":"Fui cobrado duas vezes no cartão pelo mesmo pedido","label":"cobranca"}
+{"text":"O boleto venceu e não consigo gerar a segunda via","label":"cobranca"}
+{"text":"Apareceu uma fatura de assinatura que eu não contratei","label":"cobranca"}
+{"text":"O desconto do cupom não foi aplicado no valor final","label":"cobranca"}
+{"text":"Paguei via Pix mas o pedido continua aguardando pagamento","label":"cobranca"}
+{"text":"Quero parcelar em 10 vezes mas só aparece até 6","label":"cobranca"}
+{"text":"O valor do estorno veio menor do que eu paguei","label":"cobranca"}
+{"text":"Minha nota fiscal saiu com o CPF errado","label":"cobranca"}
+{"text":"Cobraram frete mesmo eu sendo assinante NovaPrime","label":"cobranca"}
+{"text":"O cashback não caiu na minha conta depois de 30 dias","label":"cobranca"}
+{"text":"Meu cartão foi recusado três vezes seguidas no checkout","label":"cobranca"}
+{"text":"Preciso do comprovante de pagamento para reembolso da empresa","label":"cobranca"}
+{"text":"Meu pedido está parado na transportadora há uma semana","label":"entrega"}
+{"text":"O rastreamento não atualiza desde segunda-feira","label":"entrega"}
+{"text":"A caixa chegou amassada e aberta","label":"entrega"}
+{"text":"Recebi um produto diferente do que comprei","label":"entrega"}
+{"text":"O entregador disse que ninguém estava em casa mas eu estava","label":"entrega"}
+{"text":"Comprei a entrega expressa e não chegou em 24 horas","label":"entrega"}
+{"text":"Posso mudar o endereço de entrega de um pedido já despachado?","label":"entrega"}
+{"text":"Falta um item no pacote que chegou hoje","label":"entrega"}
+{"text":"O código de rastreio NT-123456 não é encontrado","label":"entrega"}
+{"text":"Qual o prazo para entregar no interior da Bahia?","label":"entrega"}
+{"text":"Meu pedido consta como entregue mas não recebi nada","label":"entrega"}
+{"text":"Quero retirar na loja física de Curitiba em vez de receber em casa","label":"entrega"}
+{"text":"O notebook não liga depois da atualização","label":"tecnico"}
+{"text":"A bateria do celular esquenta muito durante o carregamento","label":"tecnico"}
+{"text":"O fone bluetooth não pareia com o meu computador","label":"tecnico"}
+{"text":"A tela do tablet ficou com manchas e linhas verticais","label":"tecnico"}
+{"text":"O roteador cai a conexão wi-fi a cada dez minutos","label":"tecnico"}
+{"text":"Como instalo o driver da impressora no Linux?","label":"tecnico"}
+{"text":"O smartwatch não sincroniza com o aplicativo","label":"tecnico"}
+{"text":"O mouse sem fio fica travando o cursor","label":"tecnico"}
+{"text":"A câmera do celular está desfocada mesmo limpando a lente","label":"tecnico"}
+{"text":"O teclado mecânico tem uma tecla que não responde","label":"tecnico"}
+{"text":"Meu SSD não aparece na BIOS","label":"tecnico"}
+{"text":"A smart TV reinicia sozinha durante os filmes","label":"tecnico"}
+{"text":"Quero cancelar meu pedido antes de ser enviado","label":"cancelamento"}
+{"text":"Como faço para cancelar a assinatura NovaPrime?","label":"cancelamento"}
+{"text":"Desisti da compra, quero o dinheiro de volta","label":"cancelamento"}
+{"text":"Comprei sem querer, dá para cancelar?","label":"cancelamento"}
+{"text":"Quero devolver o produto, me arrependi da compra","label":"cancelamento"}
+{"text":"Preciso cancelar a garantia estendida NovaCare","label":"cancelamento"}
+{"text":"Encerrar minha conta e apagar meus dados","label":"cancelamento"}
+{"text":"Quero desistir do pedido feito ontem à noite","label":"cancelamento"}
+{"text":"Cancelar a renovação automática da assinatura anual","label":"cancelamento"}
+{"text":"Não quero mais o produto, como devolvo?","label":"cancelamento"}
+{"text":"Pedi o modelo errado, quero cancelar e comprar outro","label":"cancelamento"}
+{"text":"Solicito o cancelamento imediato da compra número 4521","label":"cancelamento"}

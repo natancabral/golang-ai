@@ -1,0 +1,8 @@
+id,cliente,valor,status
+NT-1001,Carla,349.90,entregue
+NT-1002,Diego,1299.00,atrasado
+NT-1003,Elisa,89.90,em_transito
+NT-1004,Fábio,459.50,atrasado
+NT-1005,Gabi,2199.00,entregue
+NT-1006,Hugo,129.90,atrasado
+NT-1007,Iara,799.00,em_transito

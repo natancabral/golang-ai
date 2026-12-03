@@ -1,0 +1,10 @@
+{"question":"Em quantos dias posso pedir reembolso?","expect":["21"],"doc":"politica-reembolso.md"}
+{"question":"Quanto do valor recebo de volta se o produto já foi aberto?","expect":["85"],"doc":"politica-reembolso.md"}
+{"question":"A partir de qual valor o frete é grátis no Nordeste?","expect":["499"],"doc":"frete-entrega.md"}
+{"question":"Quanto custa a entrega expressa NovaJá?","expect":["29,90"],"doc":"frete-entrega.md"}
+{"question":"Quanto custa a garantia estendida NovaCare?","expect":["9%"],"doc":"garantia.md"}
+{"question":"A garantia NovaCare cobre quedas?","expect":["não"],"doc":"garantia.md"}
+{"question":"Qual o horário do chat online?","expect":["22h"],"doc":"atendimento.md"}
+{"question":"Em quais cidades ficam as lojas físicas?","expect":["Recife"],"doc":"atendimento.md"}
+{"question":"Qual o preço anual da assinatura NovaPrime?","expect":["199"],"doc":"novaprime.md"}
+{"question":"Qual a porcentagem de cashback do NovaPrime?","expect":["5%"],"doc":"novaprime.md"}

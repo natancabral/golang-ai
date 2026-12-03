@@ -1,0 +1,6 @@
+[
+  {"id":"NT-1001","customer":"Carla","total":349.90,"status":"entregue","eta":"2026-11-20"},
+  {"id":"NT-1002","customer":"Diego","total":1299.00,"status":"atrasado","eta":"2026-11-25"},
+  {"id":"NT-1003","customer":"Elisa","total":89.90,"status":"em_transito","eta":"2026-12-04"},
+  {"id":"NT-1004","customer":"Fábio","total":459.50,"status":"atrasado","eta":"2026-11-27"}
+]

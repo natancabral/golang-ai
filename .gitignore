@@ -1,0 +1,6 @@
+**/data/index.json
+**/data/*.model.json
+**/data/out/
+results/*/raw/
+**/bin/
+**/data/index-*.json
