@@ -1,3 +1,3 @@
 module rag
 
-go 1.26.9
+go 1.22
